@@ -15,11 +15,12 @@ Original source code from [here](https://github.com/Leone25/zanichelli-downloade
 
 ## Installation
 
-1. Extract the zip file in a new folder and open it
-2. Open the folder in a terminal
+1.  Download the source code from [here](https://github.com/davidauz/zanichelli-downloader/releases/download/v1.0/zanichelli-downloader.zip) or click the above green button `Code` and click `Download Zip`
+2. Extract the zip file in a new folder and open it
+3. Open the folder in a terminal
    1. If you are on Windows 11, just right click and press `Open with Windows Terminal`
    2. If you are on Windows 10, hold `shift` on your keyboard and right click on a white space, then press `Open command window here`
-3. Type in the terminal:
+4. Type in the terminal:
    ```shell
    npm i
    ```
