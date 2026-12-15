@@ -2,20 +2,24 @@
 
 A tool to download your books from Zanichelli into PDF (Standard book) or EPUB (Liquid book).
 
+Can also decode encrypted files saved locally by the reder.
+
+Original source code from [here](https://github.com/Leone25/zanichelli-downloader)
+
 ## Requirements
 
 - [Node](https://nodejs.org/it/) >= 18.0
-- Windows 10 or higher (The script hasn't been tested on other platforms, but it may work, you will likely have issues on mac os)
+- [Node](https://nodejs.org/it/) for the offline decoding >= 22.0
+- Windows 10 or higher, Linux (The script hasn't been tested on other platforms, but it may work, you will likely have issues on mac os)
 - A modern browser (Chrome, Firefox, Edge, etc.)
 
 ## Installation
 
-1. Download the source code from [here](https://github.com/Leone25/zanichelli-downloader/archive/refs/heads/main.zip) or click the above green button `Code` and click `Download Zip`
-2. Extract the zip file in a new folder and open it
-3. Open the folder in a terminal
+1. Extract the zip file in a new folder and open it
+2. Open the folder in a terminal
    1. If you are on Windows 11, just right click and press `Open with Windows Terminal`
    2. If you are on Windows 10, hold `shift` on your keyboard and right click on a white space, then press `Open command window here`
-4. Type in the terminal:
+3. Type in the terminal:
    ```shell
    npm i
    ```
@@ -34,6 +38,21 @@ A tool to download your books from Zanichelli into PDF (Standard book) or EPUB (
 6. For some books, further actions may be required, follow the instructions on the terminal
 
 NOTE: You will get logged out from your account while the script is running. Do NOT login in a browser while it's running otherwise it will break the script.
+
+## Offline books
+
+1. Open the folder of the script in a terminal (same way as installation) and run the script with node typing:
+   ```shell
+   node offline.js
+   ```
+2. Follow instructions
+
+This will save a unencrypted copy of the chosen book in the local folder.
+
+To turn the decoded book into a pdf, use
+   ```shell
+   node offline_to_pdf.js
+   ```
 
 ## A note about EPUB
 

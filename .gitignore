@@ -1,4 +1,5 @@
 *.pdf
+*.sw[a-z]
 xps_*
 *.epub
 
